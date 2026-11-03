@@ -1,0 +1,34 @@
+.panel {
+  position: fixed; right: 20px; bottom: 20px; width: 250px; padding: 16px 16px 12px;
+  display: flex; flex-direction: column; gap: 10px;
+  background: rgba(14, 10, 30, 0.42); border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px; backdrop-filter: blur(14px) saturate(1.3); -webkit-backdrop-filter: blur(14px) saturate(1.3);
+  color: #e9e4f5; font: 12px/1.2 'Segoe UI', system-ui, sans-serif; user-select: none;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+.title { letter-spacing: 0.32em; font-size: 11px; opacity: 0.75; text-align: center; }
+.label { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.55; margin-top: 2px; }
+.panel button { font: inherit; color: inherit; cursor: pointer; }
+.seg { display: flex; gap: 4px; padding: 3px; border-radius: 10px; background: rgba(255, 255, 255, 0.07); }
+.seg button { flex: 1; padding: 8px 0; border: 0; border-radius: 8px; background: transparent; transition: 0.25s; text-transform: capitalize; }
+.seg.small button { padding: 5px 0; font-size: 11px; }
+.seg button.on { background: linear-gradient(135deg, #ff9a5a, #c95fb0); color: #1a0d24; font-weight: 600; }
+.seg button.on.ghost { background: linear-gradient(135deg, #4fe9c8, #2c8fd6); }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.chips button { padding: 5px 9px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.18); background: transparent; transition: 0.25s; }
+.chips button:hover { background: rgba(255, 255, 255, 0.1); }
+.chips button.on { background: rgba(255, 255, 255, 0.22); border-color: rgba(255, 255, 255, 0.5); }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.row span { width: 62px; opacity: 0.85; }
+.slider input { flex: 1; accent-color: #ffb36a; height: 3px; }
+.slider em { width: 24px; text-align: right; font-style: normal; opacity: 0.6; }
+.toggle { width: 38px; height: 20px; border-radius: 999px; border: 0; background: rgba(255, 255, 255, 0.18); position: relative; transition: 0.25s; }
+.toggle::after { content: ''; position: absolute; top: 3px; left: 3px; width: 14px; height: 14px; border-radius: 50%; background: #fff; transition: 0.25s; }
+.toggle.on { background: #e48a6a; }
+.toggle.on::after { left: 21px; }
+.hide { margin-top: 2px; padding: 7px; border-radius: 8px; border: 1px solid rgba(255, 255, 255, 0.14); background: transparent; opacity: 0.7; }
+.hide:hover { opacity: 1; }
+.reveal { position: fixed; right: 20px; bottom: 20px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.2); background: rgba(14, 10, 30, 0.3); color: #fff; opacity: 0.25; cursor: pointer; transition: 0.3s; }
+.reveal:hover { opacity: 0.9; }
+canvas { display: block; cursor: grab; }
+canvas:active { cursor: grabbing; }
