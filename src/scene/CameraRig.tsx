@@ -67,9 +67,9 @@ export function CameraRig() {
   useFrame((_, dtRaw) => {
     const dt = Math.min(dtRaw, 0.05)
     const st = useStore.getState()
-    if (st.autoOrbit && !gsap.isTweening(goal)) {
+    if (st.autoOrbit && st.view === 'free' && !gsap.isTweening(goal)) {
       goal.az += dt * 0.08
-      if (st.view === 'free') goal.el += (0.2 + 0.07 * Math.sin(sim.t * 0.1) - goal.el) * dt * 0.3
+      goal.el += (0.2 + 0.07 * Math.sin(sim.t * 0.1) - goal.el) * dt * 0.3
     }
     const k = 1 - Math.exp(-dt * 4)
     cur.az += (goal.az - cur.az) * k

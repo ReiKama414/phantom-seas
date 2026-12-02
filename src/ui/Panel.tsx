@@ -48,14 +48,19 @@ export function Panel() {
       <div className="label">Camera</div>
       <div className="chips">
         {VIEWS.map((v) => (
-          <button key={v.id} className={s.view === v.id ? 'on' : ''} onClick={() => s.set({ view: v.id })}>
+          <button key={v.id} className={s.view === v.id ? 'on' : ''} onClick={() => s.set({ view: v.id, autoOrbit: false })}>
             {v.label}
           </button>
         ))}
       </div>
       <label className="row">
         <span>Auto Orbit</span>
-        <button className={'toggle ' + (s.autoOrbit ? 'on' : '')} onClick={() => s.set({ autoOrbit: !s.autoOrbit })} />
+        <button
+          className={'toggle ' + (s.autoOrbit ? 'on' : '')}
+          aria-label="Auto Orbit"
+          aria-pressed={s.autoOrbit}
+          onClick={() => s.set(s.autoOrbit ? { autoOrbit: false } : { autoOrbit: true, view: 'free' })}
+        />
       </label>
       <Slider label="Wind" k="wind" max={2} />
       <Slider label="Waves" k="wave" max={2} />
