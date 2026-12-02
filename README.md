@@ -9,6 +9,8 @@
 </p>
 
 <p align="center">
+  <a href="https://reikama414.github.io/phantom-seas/">Live demo</a>
+  ·
   <a href="https://github.com/ReiKama414/phantom-seas">Star</a>
   ·
   <a href="https://reikama414.vercel.app/">Portfolio</a>
@@ -126,6 +128,7 @@ Dependencies in `package.json` stay under their own licenses. This repository do
 | | |
 | --- | --- |
 | Repository | [phantom-seas](https://github.com/ReiKama414/phantom-seas) |
+| Live demo | [GitHub Pages](https://reikama414.github.io/phantom-seas/) |
 | Author | [ReiKama414](https://github.com/ReiKama414) |
 | Portfolio | [Personal site](https://reikama414.vercel.app/) |
 | Full license text | [LICENSE](./LICENSE) |
@@ -134,16 +137,13 @@ Dependencies in `package.json` stay under their own licenses. This repository do
 
 ## License / Rights
 
-Copyright (c) ReiKama414. All rights reserved.
-
-This project is provided for personal viewing and learning only.
-Without the copyright holder's written consent, you may not use, copy, modify,
-distribute, or incorporate it into other projects (including non-commercial use).
+Released under the [MIT License](./LICENSE).
 
 - [GitHub](https://github.com/ReiKama414/phantom-seas)
+- [Live demo](https://reikama414.github.io/phantom-seas/)
 - [Portfolio](https://reikama414.vercel.app/)
 - [Full license text](./LICENSE)
 
 ---
 
-<sub>Phantom Seas · ReiKama414 · All rights reserved</sub>
+<sub>Phantom Seas · ReiKama414 · MIT</sub>

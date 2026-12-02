@@ -9,6 +9,8 @@
 </p>
 
 <p align="center">
+  <a href="https://reikama414.github.io/phantom-seas/">線上示範</a>
+  ·
   <a href="https://github.com/ReiKama414/phantom-seas">Star</a>
   ·
   <a href="https://reikama414.vercel.app/">個人網站</a>
@@ -126,6 +128,7 @@ phantom-seas/
 | | |
 | --- | --- |
 | 倉庫 | [phantom-seas](https://github.com/ReiKama414/phantom-seas) |
+| 線上示範 | [GitHub Pages](https://reikama414.github.io/phantom-seas/) |
 | 作者 | [ReiKama414](https://github.com/ReiKama414) |
 | 作品集 | [個人網站](https://reikama414.vercel.app/) |
 | 授權全文 | [LICENSE](./LICENSE) |
@@ -134,15 +137,13 @@ phantom-seas/
 
 ## License / 權限
 
-Copyright (c) ReiKama414. All rights reserved.
-
-本專案僅供個人瀏覽與學習。未經著作權人書面同意，
-不得使用、複製、修改、散布或併入其他專案（含非商業用途）
+以 [MIT License](./LICENSE) 釋出。
 
 - [GitHub](https://github.com/ReiKama414/phantom-seas)
+- [線上示範](https://reikama414.github.io/phantom-seas/)
 - [個人網站](https://reikama414.vercel.app/)
 - [授權全文](./LICENSE)
 
 ---
 
-<sub>Phantom Seas · ReiKama414 · All rights reserved</sub>
+<sub>Phantom Seas · ReiKama414 · MIT</sub>
